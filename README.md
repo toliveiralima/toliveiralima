@@ -1,42 +1,21 @@
 # Thiago Oliveira Lima
 
-Independent developer with a background in industrial maintenance. Creator of **[Orbit Actions](https://github.com/toliveiralima/orbit-actions)**, an open-source, local-first radial launcher for Windows.
+I build tools for Windows and industrial teams. My background in industrial maintenance shapes the problems I work on, from handing over a shift to finding the right procedure.
 
-Desenvolvedor independente com experiência em manutenção industrial. Criador do **[Orbit Actions](https://github.com/toliveiralima/orbit-actions)**, um lançador radial open source e local-first para Windows.
+Desenvolvo ferramentas para Windows e equipes industriais. Minha experiência em manutenção orienta os projetos que escolho, da passagem de turno à consulta de procedimentos.
 
----
+## Orbit Actions
 
-### Featured Project / Projeto Principal
+[Orbit Actions](https://github.com/toliveiralima/orbit-actions) is an open-source radial launcher for Windows 10 and 11. Hold the right mouse button or use a keyboard shortcut to bring actions to the pointer. Built with Rust, Tauri, React and TypeScript.
 
-- **[Orbit Actions `v0.4.0`](https://github.com/toliveiralima/orbit-actions)** — Free and open-source (`Apache-2.0`) radial action launcher for Windows 10/11 built with **Tauri v2**, **Rust**, **React**, and **TypeScript**. Local-first, zero telemetry, keyboard/mouse-hold activation, native **Orbit Dial** (`WM_MOUSEWHEEL`), 4/6/8 radial layouts, 5 themes, external JSON i18n (`pt-BR`/`en-US`), `30/30` screen-reader-labeled toggles, local `ErrorBoundary`, and reproducible **NSIS + MSI** releases.
+<img src="https://raw.githubusercontent.com/toliveiralima/orbit-actions/main/docs/screenshots/radial-overlay-lunar.png" width="360" alt="Orbit Actions radial menu in the Lunar theme">
 
-[![Release](https://img.shields.io/badge/release-v0.4.0-A78BFA?style=flat-square)](https://github.com/toliveiralima/orbit-actions/releases/tag/v0.4.0)
-[![Windows CI](https://github.com/toliveiralima/orbit-actions/actions/workflows/ci.yml/badge.svg)](https://github.com/toliveiralima/orbit-actions/actions/workflows/ci.yml)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=toliveiralima_orbit-actions&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=toliveiralima_orbit-actions)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=toliveiralima_orbit-actions&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=toliveiralima_orbit-actions)
-[![License](https://img.shields.io/badge/license-Apache--2.0-D9A441?style=flat-square)](https://github.com/toliveiralima/orbit-actions/blob/main/LICENSE)
+[Windows releases](https://github.com/toliveiralima/orbit-actions/releases) · [Guia em português](https://github.com/toliveiralima/orbit-actions/blob/main/README.pt-BR.md) · [Contribute](https://github.com/toliveiralima/orbit-actions/blob/main/CONTRIBUTING.md)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/toliveiralima/orbit-actions/main/docs/screenshots/orbit-radial-demo.gif" alt="Orbit Actions v0.4.0 animated radial menu demo" width="380">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/toliveiralima/orbit-actions/main/docs/screenshots/radial-overlay-lunar.png" alt="Orbit Actions v0.4.0 radial menu overlay" width="49%">
-  <img src="https://raw.githubusercontent.com/toliveiralima/orbit-actions/main/docs/screenshots/ring-editor-lunar.png" alt="Orbit Actions v0.4.0 My Rings editor" width="49%">
-</p>
+## More projects · Outros projetos
 
-[Download v0.4.0 (NSIS + MSI)](https://github.com/toliveiralima/orbit-actions/releases/tag/v0.4.0) · [Documentação (pt-BR)](https://github.com/toliveiralima/orbit-actions/blob/main/README.pt-BR.md) · [Sponsors](https://github.com/sponsors/toliveiralima)
+- [Shift Report Desk](https://github.com/toliveiralima/shift-report-desk) — Record incidents and prepare shift handover reports.
+- [Procedure Library](https://github.com/toliveiralima/procedure-library) — Write, revise and export technical procedures and checklists.
+- [Opportunity Planbook](https://github.com/toliveiralima/opportunity-planbook) — Track applications, eligibility and deadlines.
 
----
-
-### Tech Stack / Tecnologias
-
-- **Active:** `Rust` · `Tauri` · `TypeScript` · `React` · `Astro`
-- **Exploring & Contributing:** `Python` · `Go` · `Automation` · `Desktop UX`
-
----
-
-### Links
-
-- **Website:** [toliveiralima.dev](https://toliveiralima.pages.dev/)
-- **LinkedIn:** [linkedin.com/in/thiagooliveiralima94](https://www.linkedin.com/in/thiagooliveiralima94)
-- **Email:** [toliveiralima.dev@outlook.com](mailto:toliveiralima.dev@outlook.com)
+[Portfolio](https://toliveiralima.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/thiagooliveiralima94/) · [Email](mailto:toliveiralima.dev@outlook.com) · [Sponsors](https://github.com/sponsors/toliveiralima)
