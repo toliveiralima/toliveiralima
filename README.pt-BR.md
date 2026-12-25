@@ -12,7 +12,7 @@
 
 Desenvolvo software para simplificar o trabalho, automatizar tarefas e resolver problemas reais.
 
-Combino experiência prática em manutenção industrial com desenvolvimento independente de aplicações para Windows, web local-first, produtividade e operações técnicas — com foco em clareza, privacidade e zero telemetria.
+Engenheiro de Produção e Técnico em Mecatrônica com atuação em Planejamento e Controle de Manutenção (PCM) na indústria automotiva, unido ao desenvolvimento independente de aplicações para Windows, web local-first, produtividade e operações técnicas — com foco em clareza, privacidade e zero telemetria.
 
 ## Competências
 
