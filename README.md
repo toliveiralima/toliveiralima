@@ -12,7 +12,7 @@
 
 I build software to simplify work, automate tasks, and solve real-world problems.
 
-I combine hands-on industrial maintenance experience with independent software development for Windows, local-first web applications, productivity, and technical operations — prioritizing clarity, privacy, and zero telemetry.
+I combine automotive industry experience in Maintenance Planning & Control (PCM) — as a Production Engineer and Mechatronics Technician — with independent software development for Windows, local-first web applications, productivity, and technical operations, prioritizing clarity, privacy, and zero telemetry.
 
 ## Capabilities
 
